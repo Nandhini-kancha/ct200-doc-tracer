@@ -22,6 +22,7 @@ The system uses the existing `pdf_parser` with an enhancement: calculating a SHA
 ## LLM Prompt & Output Strategy
 - The prompt reconstructs the specific content of selected sections and asks the LLM to output 3-5 QA test cases. 
 - Retry/Validation: If the LLM output is malformed, we could use `instructor` or Pydantic structured outputs to force a schema. Currently, the prompt simply asks for clear formatting, and the output is treated as a generic string. If it fails or returns unexpected data, the client receives the raw string, but a production system would retry or strictly enforce schema.
+- **Idempotency Policy**: If a user submits the exact same Selection ID for generation multiple times, the API performs an `upsert` in the NoSQL TinyDB store. It silently overwrites the previous generation for that selection. This ensures that repeating a request acts as a "regenerate" feature without cluttering the database with duplicate records for the same logical selection.
 
 ## Decision Log
 

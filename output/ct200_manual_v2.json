@@ -8,6 +8,7 @@
       "level": 1,
       "heading": "Pressure Monitor — Technical &",
       "page": 1,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": []
     },
@@ -15,6 +16,7 @@
       "level": 1,
       "heading": "User Manual",
       "page": 1,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": []
     },
@@ -22,6 +24,7 @@
       "level": 1,
       "heading": "1. Device Overview",
       "page": 1,
+      "content_hash": "ada862e1c8cfac6e0814acbdf26fabe9d1fbec2870e1ec10f3091abde3538a0a",
       "content": [
         {
           "type": "paragraph",
@@ -45,6 +48,7 @@
           "level": 2,
           "heading": "1.1 Intended Use",
           "page": 1,
+          "content_hash": "d1e75a8f3053c046d8bda1db96b278f7ff040ed9fc6c59dfdab7d36273cbee04",
           "content": [
             {
               "type": "paragraph",
@@ -73,6 +77,7 @@
           "level": 2,
           "heading": "1.2 Indications and Contraindications",
           "page": 1,
+          "content_hash": "c60b118e8d6e0a194f781182997747a164d568587e1ef106686d30b60944bc3a",
           "content": [
             {
               "type": "paragraph",
@@ -99,12 +104,14 @@
       "level": 1,
       "heading": "2. Physical and Electrical Specifications",
       "page": 1,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "2.1 General Specifications",
           "page": 2,
+          "content_hash": "d5b4d7eaaee60aef685aa5febe343ebbfe65467f5336fa090b4f491cef6208a6",
           "content": [
             {
               "type": "paragraph",
@@ -176,6 +183,7 @@
               "level": 4,
               "heading": "2.1.1.1 Battery Life Under Typical Use",
               "page": 2,
+              "content_hash": "77e3d7bd258cc24a8319971ac85723a66a0a6433931dfd72200bb9cdf47aa400",
               "content": [
                 {
                   "type": "paragraph",
@@ -206,6 +214,7 @@
           "level": 2,
           "heading": "2.2 Cuff Specifications",
           "page": 2,
+          "content_hash": "807d06b79c721ee3b0955a37e423a51db9628ed11011d83695925235d1270472",
           "content": [
             {
               "type": "paragraph",
@@ -232,12 +241,14 @@
       "level": 1,
       "heading": "3. Device Operation",
       "page": 2,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "3.1 Powering On and Profile Selection",
           "page": 2,
+          "content_hash": "e7ffee07b35f6922a4a67b7f3232b533b8dcf725e6b084107b803c8245d3487a",
           "content": [
             {
               "type": "paragraph",
@@ -364,6 +375,7 @@
           "level": 2,
           "heading": "3.2 Cuff Inflation Sequence",
           "page": 3,
+          "content_hash": "bb59853d4f1e9aad276738db2577ea78980ba7d74e20c42fe9b33006effe3b67",
           "content": [
             {
               "type": "paragraph",
@@ -400,6 +412,7 @@
           "level": 2,
           "heading": "3.4 Auto Shutoff",
           "page": 3,
+          "content_hash": "3d596ac9fedce459fbb669542bb97c36e3454ad7b87175848d188e57d765074b",
           "content": [
             {
               "type": "paragraph",
@@ -420,6 +433,7 @@
           "level": 2,
           "heading": "3.3 Result Display and Classification",
           "page": 3,
+          "content_hash": "dc63485f9b9aecd9483b4b3d4f2171c0a6c61d28e94520e386904180d4ad453c",
           "content": [
             {
               "type": "paragraph",
@@ -468,12 +482,14 @@
       "level": 1,
       "heading": "4. Alarms and Safety Behavior",
       "page": 4,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "4.1 Overpressure Protection",
           "page": 4,
+          "content_hash": "8b9dfc86670589bea9edb6783024b5bec45c79d74c122357162cdbc8fd5e1173",
           "content": [
             {
               "type": "paragraph",
@@ -498,6 +514,7 @@
           "level": 2,
           "heading": "4.2 Error Codes",
           "page": 4,
+          "content_hash": "dbf8e0481bc35f5bdf9ceee6987cbf5dadc6aaf4c76dff3a11b11b94b5f9f7dd",
           "content": [
             {
               "type": "paragraph",
@@ -626,6 +643,7 @@
           "level": 2,
           "heading": "4.3 Alarm Thresholds",
           "page": 4,
+          "content_hash": "3346c4e6d568e7e3a9d77f71e03193d5c2c416d650a6f6151bbd1a0bcb55b370",
           "content": [
             {
               "type": "paragraph",
@@ -820,12 +838,14 @@
       "level": 1,
       "heading": "5. Data Management",
       "page": 5,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "5.1 Local Storage",
           "page": 5,
+          "content_hash": "ed08d21cf8c5733e19c9d27c92ae04bccf0fd71fdf7544a8ffdc427798392dbd",
           "content": [
             {
               "type": "paragraph",
@@ -853,6 +873,7 @@
           "level": 2,
           "heading": "5.2 Bluetooth Sync",
           "page": 5,
+          "content_hash": "8003db1c702b4e0e798eef3e60fcbf8dd2e70c1aabe6c7209762237923c3c86a",
           "content": [
             {
               "type": "paragraph",
@@ -877,6 +898,7 @@
           "level": 2,
           "heading": "5.3 Data Export",
           "page": 5,
+          "content_hash": "55dbb7b5ae4e8c0ae8a2b3e7e431fb84222cb1b0ccaebddaf6d47604e94abd73",
           "content": [
             {
               "type": "paragraph",
@@ -903,12 +925,14 @@
       "level": 1,
       "heading": "6. Maintenance and Cleaning",
       "page": 5,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "6.1 Cleaning Instructions",
           "page": 5,
+          "content_hash": "8e6e25b66336be600cc37f3133a579b6bd863e7d35894b6f6b4b4e21be290745",
           "content": [
             {
               "type": "paragraph",
@@ -929,6 +953,7 @@
           "level": 2,
           "heading": "6.2 Calibration",
           "page": 6,
+          "content_hash": "40a5bf7aa04ac09e199bca7bfc724a28b620b0fa4201ec07c59661edc5c79096",
           "content": [
             {
               "type": "paragraph",
@@ -955,12 +980,14 @@
       "level": 1,
       "heading": "7. Troubleshooting",
       "page": 6,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "7.1 Error Codes",
           "page": 6,
+          "content_hash": "052e4cb419b5f50802de06d43865de200fc104af67c28d0a3b509d10ea8eb726",
           "content": [
             {
               "type": "paragraph",
@@ -985,6 +1012,7 @@
           "level": 2,
           "heading": "7.2 Inconsistent Readings",
           "page": 6,
+          "content_hash": "28da7474839ddad10e95152da3c15b071b1360b9e9d5cb073c5bab33a204f57d",
           "content": [
             {
               "type": "paragraph",
@@ -1011,12 +1039,14 @@
       "level": 1,
       "heading": "8. Regulatory Information",
       "page": 6,
+      "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "content": [],
       "subsections": [
         {
           "level": 2,
           "heading": "8.1 Classification",
           "page": 6,
+          "content_hash": "1f51c89ca0592491f9ffd4ac727a887ec9efd8dbf0d035bfc2fa1c5a1ba63cf7",
           "content": [
             {
               "type": "paragraph",

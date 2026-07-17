@@ -1,5 +1,6 @@
 import json
 from fastapi import FastAPI, UploadFile, File, HTTPException, Depends
+from fastapi.responses import RedirectResponse
 from sqlalchemy.orm import Session
 from sqlalchemy import or_
 
@@ -10,6 +11,10 @@ from pdf_parser.pipeline import PDFParsingPipeline
 models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="CT-200 Technical Document API")
+
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse(url="/docs")
 
 def build_logical_path(section, parent_path=""):
     path = f"{parent_path}/{section.heading}" if parent_path else section.heading
