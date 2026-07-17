@@ -1,0 +1,13 @@
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+Pillow>=10.0.0
+
+fastapi
+uvicorn
+sqlalchemy
+tinydb
+openai
+pydantic
+pytest

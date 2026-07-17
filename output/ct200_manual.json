@@ -1,0 +1,932 @@
+{
+  "title": "CardioTrack CT-200 Home Blood",
+  "source": "ct200_manual.pdf",
+  "page_count": 6,
+  "used_ocr": false,
+  "sections": [
+    {
+      "level": 1,
+      "heading": "Pressure Monitor — Technical &",
+      "page": 1,
+      "content": [],
+      "subsections": []
+    },
+    {
+      "level": 1,
+      "heading": "User Manual",
+      "page": 1,
+      "content": [],
+      "subsections": []
+    },
+    {
+      "level": 1,
+      "heading": "1. Device Overview",
+      "page": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The CardioTrack CT-200 is an oscillometric, upper-arm blood pressure"
+        },
+        {
+          "type": "paragraph",
+          "text": "monitor intended for home use by adult users. It measures systolic"
+        },
+        {
+          "type": "paragraph",
+          "text": "pressure, diastolic pressure, and pulse rate, and stores up to 200"
+        },
+        {
+          "type": "paragraph",
+          "text": "readings across two user profiles."
+        }
+      ],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "1.1 Intended Use",
+          "page": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The CT-200 is intended to non-invasively measure blood pressure and"
+            },
+            {
+              "type": "paragraph",
+              "text": "pulse rate in adults with an arm circumference of 22–42 cm. It is not"
+            },
+            {
+              "type": "paragraph",
+              "text": "intended for use on neonates, infants, or pregnant users, and is not a"
+            },
+            {
+              "type": "paragraph",
+              "text": "diagnostic device — readings should be interpreted by a qualified"
+            },
+            {
+              "type": "paragraph",
+              "text": "clinician."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "1.2 Indications and Contraindications",
+          "page": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The device should not be used on the arm ipsilateral to a mastectomy,"
+            },
+            {
+              "type": "paragraph",
+              "text": "on limbs with an active intravenous line, or on users with severe"
+            },
+            {
+              "type": "paragraph",
+              "text": "arrhythmia without clinician guidance, since oscillometric measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "can be unreliable in these cases."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "2. Physical and Electrical Specifications",
+      "page": 1,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "2.1 General Specifications",
+          "page": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Parameter"
+            },
+            {
+              "type": "paragraph",
+              "text": "Value"
+            },
+            {
+              "type": "paragraph",
+              "text": "Measurement method"
+            },
+            {
+              "type": "paragraph",
+              "text": "Oscillometric"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pressure range"
+            },
+            {
+              "type": "paragraph",
+              "text": "0–299 mmHg"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pulse range"
+            },
+            {
+              "type": "paragraph",
+              "text": "40–199 bpm"
+            },
+            {
+              "type": "paragraph",
+              "text": "Accuracy (pressure)"
+            },
+            {
+              "type": "paragraph",
+              "text": "±3 mmHg"
+            },
+            {
+              "type": "paragraph",
+              "text": "Accuracy (pulse)"
+            },
+            {
+              "type": "paragraph",
+              "text": "±5%"
+            },
+            {
+              "type": "paragraph",
+              "text": "Power source"
+            },
+            {
+              "type": "paragraph",
+              "text": "4x AA batteries or 6V DC adapter"
+            },
+            {
+              "type": "paragraph",
+              "text": "Display"
+            },
+            {
+              "type": "paragraph",
+              "text": "Backlit LCD"
+            }
+          ],
+          "subsections": [
+            {
+              "level": 4,
+              "heading": "2.1.1.1 Battery Life Under Typical Use",
+              "page": 2,
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Under typical use (three measurements per day), four AA alkaline"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "batteries provide approximately 300 measurement cycles before"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "requiring replacement. The device displays a low‑battery icon once"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "remaining capacity falls below 15%."
+                }
+              ],
+              "subsections": []
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "heading": "2.2 Cuff Specifications",
+          "page": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The standard cuff supplied with the CT‑200 fits arm circumferences of"
+            },
+            {
+              "type": "paragraph",
+              "text": "22–32 cm. A separate large cuff (part number CT200‑LC) is available for"
+            },
+            {
+              "type": "paragraph",
+              "text": "32–42 cm and must be ordered separately; using the standard cuff"
+            },
+            {
+              "type": "paragraph",
+              "text": "outside its rated range will produce inaccurate readings."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "3. Device Operation",
+      "page": 2,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "3.1 Powering On and Profile Selection",
+          "page": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Press and hold the power button for one second to power on the device."
+            },
+            {
+              "type": "paragraph",
+              "text": "Use the profile button to select User 1 or User 2 before beginning a"
+            },
+            {
+              "type": "paragraph",
+              "text": "measurement; readings are stored against whichever profile is active at"
+            },
+            {
+              "type": "paragraph",
+              "text": "the time of measurement."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Parameter",
+                  "Value"
+                ],
+                [
+                  "Measurement method",
+                  "Oscillometric"
+                ],
+                [
+                  "Pressure range",
+                  "0–299 mmHg"
+                ],
+                [
+                  "Pulse range",
+                  "40–199 bpm"
+                ],
+                [
+                  "Accuracy (pressure)",
+                  "±3 mmHg"
+                ],
+                [
+                  "Accuracy (pulse)",
+                  "±5%"
+                ],
+                [
+                  "Power source",
+                  "4x AA batteries or 6V DC adapter"
+                ],
+                [
+                  "Display",
+                  "Backlit LCD"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Pressure",
+                  "range"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "0–",
+                  "299",
+                  "mmHg"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Accuracy",
+                  "(pressure)"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "±3",
+                  "mmHg"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "Power",
+                  "",
+                  "source"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "4x",
+                  "AA",
+                  "batteries",
+                  "",
+                  "or",
+                  "",
+                  "6V",
+                  "",
+                  "DC",
+                  "",
+                  "adapter"
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "3.2 Cuff Inflation Sequence",
+          "page": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "On starting a measurement, the device inflates the cuff to an initial target"
+            },
+            {
+              "type": "paragraph",
+              "text": "of 180 mmHg. If the user's pulse is not detected by 180 mmHg, the"
+            },
+            {
+              "type": "paragraph",
+              "text": "device inflates in 40 mmHg increments up to a maximum of 299 mmHg"
+            },
+            {
+              "type": "paragraph",
+              "text": "before aborting with an error. Deflation occurs in controlled steps of"
+            },
+            {
+              "type": "paragraph",
+              "text": "approximately 3 mmHg to capture oscillometric pulse data."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "3.4 Auto Shutoff",
+          "page": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "To conserve battery, the CT‑200 automatically powers off after 60"
+            },
+            {
+              "type": "paragraph",
+              "text": "seconds of inactivity on the home screen, and after 3 minutes of"
+            },
+            {
+              "type": "paragraph",
+              "text": "inactivity if a measurement screen is left open without starting a reading."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "3.3 Result Display and Classification",
+          "page": 3,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "After a completed measurement, the device displays systolic pressure,"
+            },
+            {
+              "type": "paragraph",
+              "text": "diastolic pressure, and pulse rate simultaneously, along with a"
+            },
+            {
+              "type": "paragraph",
+              "text": "classification indicator (see 2.1, 4.3 for related specifications and alarm"
+            },
+            {
+              "type": "list",
+              "items": [
+                "based on the most recent joint clinical guidance available at"
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "text": "time of manufacture."
+            },
+            {
+              "type": "list",
+              "items": [
+                "Normal: systolic < 120 and diastolic < 80",
+                "Elevated: systolic 120–129 and diastolic < 80",
+                "Hypertension Stage 1: systolic 130–139 or diastolic 80–89",
+                "Hypertension Stage 2: systolic ≥ 140 or diastolic ≥ 90",
+                "Hypertensive Crisis: systolic > 180 or diastolic > 120 — device"
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "text": "recommends seeking immediate medical attention"
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "4. Alarms and Safety Behavior",
+      "page": 3,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "4.1 Overpressure Protection",
+          "page": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "If cuff pressure exceeds 299 mmHg at any point, or exceeds 300 mmHg"
+            },
+            {
+              "type": "paragraph",
+              "text": "for longer than 3 seconds due to sensor fault, the device immediately"
+            },
+            {
+              "type": "paragraph",
+              "text": "triggers an emergency deflation valve, halting inflation and venting the"
+            },
+            {
+              "type": "paragraph",
+              "text": "cuff within 2 seconds, independent of the main firmware control loop."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "4.2 Error Codes",
+          "page": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Code"
+            },
+            {
+              "type": "paragraph",
+              "text": "Meaning"
+            },
+            {
+              "type": "paragraph",
+              "text": "Device Behavior"
+            },
+            {
+              "type": "paragraph",
+              "text": "E1"
+            },
+            {
+              "type": "paragraph",
+              "text": "Cuff not connected or"
+            },
+            {
+              "type": "paragraph",
+              "text": "Aborts measurement, displays E1"
+            },
+            {
+              "type": "paragraph",
+              "text": "leak detected"
+            },
+            {
+              "type": "paragraph",
+              "text": "E2"
+            },
+            {
+              "type": "paragraph",
+              "text": "Motion artifact detected"
+            },
+            {
+              "type": "paragraph",
+              "text": "Aborts measurement, displays"
+            },
+            {
+              "type": "paragraph",
+              "text": "during measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "E2, prompts retry"
+            },
+            {
+              "type": "paragraph",
+              "text": "E3"
+            },
+            {
+              "type": "paragraph",
+              "text": "Overpressure condition"
+            },
+            {
+              "type": "paragraph",
+              "text": "Auto-deflates within 2 seconds,"
+            },
+            {
+              "type": "paragraph",
+              "text": "displays E3"
+            },
+            {
+              "type": "paragraph",
+              "text": "E4"
+            },
+            {
+              "type": "paragraph",
+              "text": "Low battery during"
+            },
+            {
+              "type": "paragraph",
+              "text": "Aborts measurement, displays E4"
+            },
+            {
+              "type": "paragraph",
+              "text": "measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "E5"
+            },
+            {
+              "type": "paragraph",
+              "text": "Internal sensor fault"
+            },
+            {
+              "type": "paragraph",
+              "text": "Device disables measurement"
+            },
+            {
+              "type": "paragraph",
+              "text": "function, displays E5 until"
+            },
+            {
+              "type": "paragraph",
+              "text": "serviced"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "4.3 Alarm Thresholds",
+          "page": 4,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The device does not sound an audible alarm for elevated readings by"
+            },
+            {
+              "type": "paragraph",
+              "text": "default; audible alarms are limited to the E1–E5 error conditions above"
+            },
+            {
+              "type": "paragraph",
+              "text": "and are user‑configurable in the settings menu, except for E3"
+            },
+            {
+              "type": "paragraph",
+              "text": "(overpressure), which cannot be silenced for safety reasons."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "5. Data Management",
+      "page": 4,
+      "content": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Code",
+              "Meaning",
+              "Device Behavior"
+            ],
+            [
+              "E1",
+              "Cuff not connected or\nleak detected",
+              "Aborts measurement, displays E1"
+            ],
+            [
+              "E2",
+              "Motion artifact detected\nduring measurement",
+              "Aborts measurement, displays\nE2, prompts retry"
+            ],
+            [
+              "E3",
+              "Overpressure condition",
+              "Auto-deflates within 2 seconds,\ndisplays E3"
+            ],
+            [
+              "E4",
+              "Low battery during\nmeasurement",
+              "Aborts measurement, displays E4"
+            ],
+            [
+              "E5",
+              "Internal sensor fault",
+              "Device disables measurement\nfunction, displays E5 until\nserviced"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Motion",
+              "artifact",
+              "",
+              "detected"
+            ],
+            [
+              "during",
+              "measurement",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Aborts",
+              "",
+              "",
+              "",
+              "measurement,",
+              "",
+              "",
+              "",
+              "displays"
+            ],
+            [
+              "E2,",
+              "",
+              "prompts",
+              "",
+              "",
+              "",
+              "retry",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Low",
+              "",
+              "battery",
+              "",
+              "during"
+            ],
+            [
+              "measurement",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Aborts",
+              "",
+              "measurement,",
+              "",
+              "displays",
+              "",
+              "E4"
+            ]
+          ]
+        }
+      ],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "5.1 Local Storage",
+          "page": 5,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The CT‑200 stores up to 100 readings per user profile in non‑volatile"
+            },
+            {
+              "type": "list",
+              "items": [
+                "When storage is full, the oldest reading for that profile is"
+              ],
+              "ordered": true
+            },
+            {
+              "type": "paragraph",
+              "text": "overwritten automatically; there is no user‑facing warning before this"
+            },
+            {
+              "type": "paragraph",
+              "text": "occurs."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "5.2 Bluetooth Sync",
+          "page": 5,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The device can pair with the CardioTrack companion app via Bluetooth"
+            },
+            {
+              "type": "paragraph",
+              "text": "Low Energy. Readings sync automatically when the app is open and the"
+            },
+            {
+              "type": "paragraph",
+              "text": "device is within range; there is no manual \"sync now\" trigger in firmware"
+            },
+            {
+              "type": "paragraph",
+              "text": "version 1.x."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "6. Maintenance and Cleaning",
+      "page": 5,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "6.1 Cleaning Instructions",
+          "page": 5,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Wipe the device body and cuff exterior with a soft, dry cloth or one lightly"
+            },
+            {
+              "type": "paragraph",
+              "text": "dampened with water. Do not submerge the device or cuff, and do not"
+            },
+            {
+              "type": "paragraph",
+              "text": "use alcohol, solvents, or abrasive cleaners on the display."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "6.2 Calibration",
+          "page": 5,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Anthropic recommends professional recalibration every 2 years or after"
+            },
+            {
+              "type": "paragraph",
+              "text": "any drop or significant impact. The device does not perform"
+            },
+            {
+              "type": "paragraph",
+              "text": "self‑calibration; there is no field calibration procedure available to end"
+            },
+            {
+              "type": "paragraph",
+              "text": "users."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "7. Troubleshooting",
+      "page": 5,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "7.1 Error Codes",
+          "page": 6,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "If a code from Section 4.2 appears and persists after following the"
+            },
+            {
+              "type": "paragraph",
+              "text": "on‑screen retry prompt twice, users should discontinue use and contact"
+            },
+            {
+              "type": "paragraph",
+              "text": "CardioTrack support rather than attempting further self‑diagnosis,"
+            },
+            {
+              "type": "paragraph",
+              "text": "particularly for E5, which indicates an internal sensor fault."
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "level": 2,
+          "heading": "7.2 Inconsistent Readings",
+          "page": 6,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Inconsistent readings between measurements are most commonly"
+            },
+            {
+              "type": "paragraph",
+              "text": "caused by cuff mispositioning, talking or moving during measurement, or"
+            },
+            {
+              "type": "paragraph",
+              "text": "measuring within 30 minutes of exercise, caffeine, or smoking; the"
+            },
+            {
+              "type": "paragraph",
+              "text": "manual recommends resting quietly for 5 minutes before remeasuring."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "8. Regulatory Information",
+      "page": 6,
+      "content": [],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "8.1 Classification",
+          "page": 6,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "The CT‑200 is classified as a Class II medical device under applicable"
+            },
+            {
+              "type": "paragraph",
+              "text": "regulations for non‑invasive blood pressure monitors and has been"
+            },
+            {
+              "type": "paragraph",
+              "text": "validated against relevant clinical accuracy standards for oscillometric"
+            },
+            {
+              "type": "paragraph",
+              "text": "devices."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    }
+  ]
+}

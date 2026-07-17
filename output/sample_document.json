@@ -1,0 +1,82 @@
+{
+  "title": "Engineering Safety Manual",
+  "source": "input\\sample_document.pdf",
+  "page_count": 2,
+  "used_ocr": false,
+  "sections": [
+    {
+      "level": 1,
+      "heading": "1. Introduction",
+      "page": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "This document defines safety requirements for engineering operations."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Follow all regulatory guidelines",
+            "Report incidents within 24 hours"
+          ],
+          "ordered": false
+        }
+      ],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "1.1 Scope",
+          "page": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Applies to all personnel working on active project sites."
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "heading": "2. Equipment Requirements",
+      "page": 1,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Equipment must meet the following standards:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Certified calibration records",
+            "Protective housing installed"
+          ],
+          "ordered": true
+        }
+      ],
+      "subsections": [
+        {
+          "level": 2,
+          "heading": "Appendix A: Inspection Table",
+          "page": 2,
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Item | Requirement | Frequency"
+            },
+            {
+              "type": "paragraph",
+              "text": "PPE | Mandatory | Daily"
+            },
+            {
+              "type": "paragraph",
+              "text": "Alarms | Functional test | Weekly"
+            }
+          ],
+          "subsections": []
+        }
+      ]
+    }
+  ]
+}
