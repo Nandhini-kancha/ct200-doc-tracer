@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict, Field
 from typing import List, Optional, Any
 
 class SectionNodeBase(BaseModel):
@@ -16,15 +16,12 @@ class SectionNodeResponse(SectionNodeBase):
     version_id: int
     parent_id: Optional[int]
     
-    class Config:
-        orm_mode = True
-        from_attributes = True
+    model_config = ConfigDict(from_attributes=True)
 
 class SectionNodeTreeResponse(SectionNodeResponse):
-    children: List['SectionNodeTreeResponse'] = []
+    children: List['SectionNodeTreeResponse'] = Field(default_factory=list)
     
-    class Config:
-        from_attributes = True
+    model_config = ConfigDict(from_attributes=True)
 
 class SelectionCreate(BaseModel):
     name: str
@@ -36,8 +33,7 @@ class SelectionResponse(BaseModel):
     version_id: int
     node_ids: List[int]
 
-    class Config:
-        from_attributes = True
+    model_config = ConfigDict(from_attributes=True)
 
 class DiffResponse(BaseModel):
     stale: bool

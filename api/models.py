@@ -1,5 +1,5 @@
 from sqlalchemy import Column, Integer, String, Text, ForeignKey, JSON
-from sqlalchemy.orm import relationship
+from sqlalchemy.orm import relationship, backref
 from .database import Base
 
 class Document(Base):
@@ -30,7 +30,7 @@ class SectionNode(Base):
     content_hash = Column(String)
     
     version = relationship("DocumentVersion", back_populates="nodes")
-    children = relationship("SectionNode", backref="parent", remote_side=[id])
+    children = relationship("SectionNode", backref=backref("parent", remote_side=[id]))
 
 class Selection(Base):
     __tablename__ = "selections"
