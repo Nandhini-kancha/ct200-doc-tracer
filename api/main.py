@@ -181,7 +181,13 @@ def generate_test_cases(selection_id: int, db: Session = Depends(get_db)):
     
     api_key = os.getenv("OPENAI_API_KEY", "mock-key")
     if api_key == "mock-key":
-        generated_cases = "MOCK TEST CASE 1: Check power on.\nMOCK TEST CASE 2: Check overpressure error."
+        mock_cases = []
+        for idx, node in enumerate(nodes, start=1):
+            mock_cases.append(f"MOCK TEST CASE {idx}: Verify functionality for section '{node.heading}'.")
+            if node.content_text:
+                snippet = node.content_text.strip().replace("\n", " ")[:80]
+                mock_cases.append(f"   Details/Check: Ensure compliance with statement: \"{snippet}...\"")
+        generated_cases = "\n".join(mock_cases) if mock_cases else "MOCK TEST CASE 1: General verification."
     else:
         try:
             client = OpenAI(api_key=api_key)
