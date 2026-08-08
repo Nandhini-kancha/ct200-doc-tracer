@@ -179,15 +179,18 @@ def generate_test_cases(selection_id: int, db: Session = Depends(get_db)):
     import os
     from openai import OpenAI
     
-    api_key = os.getenv("OPENAI_API_KEY", "mock-key")
-    if api_key == "mock-key":
+    def generate_mock_cases(node_list):
         mock_cases = []
-        for idx, node in enumerate(nodes, start=1):
+        for idx, node in enumerate(node_list, start=1):
             mock_cases.append(f"MOCK TEST CASE {idx}: Verify functionality for section '{node.heading}'.")
             if node.content_text:
                 snippet = node.content_text.strip().replace("\n", " ")[:80]
                 mock_cases.append(f"   Details/Check: Ensure compliance with statement: \"{snippet}...\"")
-        generated_cases = "\n".join(mock_cases) if mock_cases else "MOCK TEST CASE 1: General verification."
+        return "\n".join(mock_cases) if mock_cases else "MOCK TEST CASE 1: General verification."
+
+    api_key = os.getenv("OPENAI_API_KEY", "mock-key")
+    if api_key == "mock-key":
+        generated_cases = generate_mock_cases(nodes)
     else:
         try:
             client = OpenAI(api_key=api_key)
@@ -200,7 +203,8 @@ def generate_test_cases(selection_id: int, db: Session = Depends(get_db)):
             )
             generated_cases = response.choices[0].message.content
         except Exception as e:
-            raise HTTPException(status_code=500, detail=str(e))
+            # Fallback to dynamic mock if OpenAI API call fails (e.g., 429 quota exceeded)
+            generated_cases = generate_mock_cases(nodes)
             
     # Save to NoSQL
     from tinydb import Query
